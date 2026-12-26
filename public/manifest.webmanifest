@@ -1,0 +1,13 @@
+{
+  "name": "Campus Lost & Found",
+  "short_name": "Lost & Found",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b1b1a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }],
+  "shortcuts": [
+    { "name": "Report lost item", "url": "/report?kind=lost" },
+    { "name": "Report found item", "url": "/report?kind=found" }
+  ]
+}

@@ -68,3 +68,8 @@ node_modules/
 # dataconnect generated files
 .dataconnect
 
+
+# Build output and local settings
+dist/
+.env.local
+.env.*.local

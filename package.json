@@ -1,5 +1,33 @@
 {
+  "name": "campus-lost-and-found",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:rules": "npx --yes firebase-tools@16 emulators:exec --only firestore --project demo-lost-and-found \"vitest run tests/rules\"",
+    "deploy": "npm run build && npx --yes firebase-tools@16 deploy --only hosting,firestore"
+  },
   "dependencies": {
-    "@google/generative-ai": "^0.24.1"
+    "@fontsource-variable/inter": "^6.0.0",
+    "firebase": "^13.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
